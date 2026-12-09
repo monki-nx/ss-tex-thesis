@@ -1,12 +1,18 @@
-# Asistente de accesibilidad web para personas con discapacidad visual mediante Inteligencia Artificial
+# Relator de pantalla: memoria de título (plantilla LaTeX, UTFSM)
 
-Fuente en LaTeX de una memoria para optar al título de Ingeniero Civil en Informática de la Universidad Técnica Federico Santa María (UTFSM). Actualmente en desarrollo.
+Fuente en LaTeX de la memoria "Implementación de un relator de pantalla para sitios web basado en inteligencia artificial como herramienta de accesibilidad para personas con discapacidad visual", para optar al título de Ingeniero Civil en Informática del Departamento de Informática de la Universidad Técnica Federico Santa María (UTFSM). El repositorio parte de la plantilla LaTeX de memorias de título del Departamento.
+
+## Estado del proyecto
+
+Corresponde al proyecto de titulación "Relator de pantalla". El proyecto se encuentra finalizado y el repositorio queda archivado como referencia, sin mantenimiento.
+
+La versión final del documento es la **v1.0**: [`releases/main - v1.0.pdf`](releases/main%20-%20v1.0.pdf). El resto de los archivos de `releases/` son versiones intermedias.
 
 ## Sobre la memoria
 
 Los lectores de pantalla tradicionales (como JAWS o NVDA) interpretan el DOM de una página web, pero no su contenido visual: imágenes, gráficos, captchas o la estructura espacial de un sitio quedan fuera de su alcance. Esta memoria propone y valida un prototipo que, a partir de capturas de pantalla de un sitio web, usa un modelo de visión y lenguaje (VLM) para interpretar ese contenido visual y comunicarlo por voz, como complemento a los lectores de pantalla existentes.
 
-La metodología de trabajo sigue cuatro etapas: una encuesta a personas con discapacidad visual para levantar y validar el problema, el desarrollo de un prototipo funcional, un benchmark para seleccionar el modelo VLM más adecuado, y una validación final con usuarios reales.
+La metodología de trabajo sigue cuatro etapas: una encuesta a personas con discapacidad visual para levantar y validar el problema, el desarrollo de un prototipo funcional, un benchmark para seleccionar el modelo VLM más adecuado, y una validación final con usuarios.
 
 ## Contenido del repositorio
 
@@ -25,6 +31,7 @@ El documento se compila a partir de `main.tex`, que incluye un archivo por capí
 | `700_conclusiones.tex` | Conclusiones |
 | `800_anexos.tex` | Anexos |
 | `bibliografia.bib` | Referencias bibliográficas (BibTeX) |
+| `releases/` | PDF compilados de cada versión (la final es v1.0) |
 
 Este es un fork de [autopawn/tex-thesis-template](https://github.com/autopawn/tex-thesis-template), la planilla LaTeX estándar usada para memorias de título en el Departamento de Informática de la UTFSM.
 
